@@ -1,0 +1,19 @@
+OrderID,Customer,City,Product,Category,Quantity,Price,Sales,Profit,OrderDate
+2001,Rohit Kumar,Pune,Printer,Electronics,3,14500.0,43500.0,4981.96,2026-02-24
+2002,Karan Singh,Chennai,Bookshelf,Furniture,7,9200.0,64400.0,13246.77,2026-02-08
+2003,Rahul Sharma,Bangalore,Keyboard,Electronics,8,1800.0,14400.0,1335.27,2026-02-05
+2004,Karan Singh,Kochi,Keyboard,Electronics,7,1800.0,12600.0,2060.07,2026-02-20
+2005,Rahul Sharma,Bangalore,Notebook,Stationery,5,120.0,600.0,129.57,2026-02-22
+2006,Meera Joshi,Bangalore,Pen Pack,Stationery,5,50.0,250.0,46.9,2026-02-10
+2007,Arjun Nair,Delhi,Office Chair,Furniture,3,6500.0,19500.0,2798.67,2026-02-17
+2008,Rohit Kumar,Mumbai,Mouse,Electronics,5,750.0,3750.0,741.88,2026-02-05
+2009,Rohit Kumar,Hyderabad,Desk,Furniture,3,8500.0,25500.0,3965.58,2026-02-20
+2010,Meera Joshi,Pune,Desk,Furniture,8,8500.0,68000.0,5625.42,2026-02-08
+2011,Priya Reddy,Bangalore,Laptop,Electronics,4,55000.0,220000.0,44642.7,2026-02-24
+2012,Rohit Kumar,Delhi,Notebook,Stationery,2,120.0,240.0,52.06,2026-02-05
+2013,Anjali Mehta,Kochi,Notebook,Stationery,3,120.0,360.0,42.16,2026-02-07
+2014,Karan Singh,Chennai,Pen Pack,Stationery,4,50.0,200.0,35.96,2026-02-15
+2015,Sneha Patil,Bangalore,Pen Pack,Stationery,8,50.0,400.0,38.78,2026-02-11
+2016,Rahul Sharma,Bangalore,Laptop,Electronics,4,55000.0,220000.0,35723.96,2026-02-23
+2017,Rahul Sharma,Chennai,Laptop,Electronics,4,55000.0,220000.0,19675.93,2026-02-03
+2018,Divya Rao,Mumbai,Pen Pack,Stationery,4,50.0,200.0,23.8,2026-02-18

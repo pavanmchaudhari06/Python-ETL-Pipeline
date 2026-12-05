@@ -1,0 +1,16 @@
+OrderID,Customer,City,Product,Category,Quantity,Price,Sales,Profit,OrderDate
+1001,Sneha Patil,Mumbai,Mouse,Electronics,1,750.0,750.0,137.86,2026-02-05
+1002,Rahul Sharma,Hyderabad,Mouse,Electronics,2,750.0,1500.0,244.0,2026-02-03
+1003,Rahul Sharma,Mumbai,Monitor,Electronics,4,12500.0,50000.0,7537.49,2026-02-23
+1004,Anjali Mehta,Pune,Pen Pack,Stationery,7,50.0,350.0,38.8,2026-02-26
+1005,Meera Joshi,Pune,Laptop,Electronics,3,55000.0,165000.0,29327.02,2026-02-05
+1006,Karan Singh,Bangalore,Monitor,Electronics,6,12500.0,75000.0,7073.21,2026-02-12
+1007,Divya Rao,Bangalore,Desk,Furniture,5,8500.0,42500.0,8202.41,2026-02-13
+1008,Anjali Mehta,Chennai,Mouse,Electronics,5,750.0,3750.0,735.44,2026-02-19
+1009,Sneha Patil,Pune,Monitor,Electronics,2,12500.0,25000.0,2160.39,2026-02-03
+1010,Divya Rao,Chennai,Monitor,Electronics,2,12500.0,25000.0,3330.44,2026-02-06
+1011,Arjun Nair,Bangalore,Desk,Furniture,6,8500.0,51000.0,5575.88,2026-02-20
+1012,Karan Singh,Pune,Keyboard,Electronics,4,1800.0,7200.0,740.71,2026-02-21
+1013,Rahul Sharma,Mumbai,Pen Pack,Stationery,4,50.0,200.0,35.17,2026-02-27
+1014,Priya Reddy,Mumbai,Laptop,Electronics,6,55000.0,330000.0,44933.81,2026-02-19
+1015,Karan Singh,Jaipur,Desk,Furniture,4,8500.0,34000.0,5839.89,2026-02-05

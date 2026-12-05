@@ -1,0 +1,9 @@
+Metrics,Values
+Records read,0
+Duplicate Removed ,1
+Missing Values ,"{'No of Missing Cities': np.int64(1), 'No of Missing Customers': np.int64(0)}"
+Invalid Dates ,1
+Records After Cleaning,15
+Records Inserted ,15
+Status of ETL ,Success
+Error,

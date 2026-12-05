@@ -1,0 +1,17 @@
+OrderID,Customer,City,Product,Category,Quantity,Price,Sales,Profit,OrderDate
+4001,Amit Verma,Pune,Mouse,Electronics,2,750.0,1500.0,275.91,2026-02-10
+4002,Sneha Patil,Pune,Bookshelf,Furniture,4,9200.0,36800.0,6641.14,2026-02-17
+4003,Rahul Sharma,Bangalore,Notebook,Stationery,5,120.0,600.0,,2026-02-21
+4004,Meera Joshi,Delhi,Office Chair,Furniture,5,6500.0,32500.0,2800.59,2026-02-21
+4005,Rohit Kumar,,Printer,Electronics,3,14500.0,43500.0,7994.1,2026-02-18
+4006,Amit Verma,Hyderabad,Laptop,Electronics,2,55000.0,110000.0,9958.76,2026-02-27
+4007,Rahul Sharma,Pune,Desk,Furniture,3,8500.0,25500.0,3574.34,invalid-date
+4008,Sneha Patil,Bangalore,Laptop,Electronics,6,55000.0,330000.0,36105.54,2026-02-12
+4009,Amit Verma,Mumbai,Pen Pack,Stationery,7,50.0,350.0,75.72,2026-02-28
+4010,Rahul Sharma,Delhi,Keyboard,Electronics,3,1800.0,5400.0,1098.35,2026-02-24
+4011,Sneha Patil,Pune,Desk,Furniture,7,8500.0,59500.0,11442.62,2026-02-06
+4012,Divya Rao,Mumbai,Mouse,Electronics,7,750.0,5250.0,1061.04,2026-02-07
+4013,Sneha Patil,Mumbai,Notebook,Stationery,6,120.0,720.0,88.36,2026-02-01
+4014,Priya Reddy,Pune,Monitor,Electronics,7,12500.0,87500.0,11021.21,2026-02-12
+4015,Rohit Kumar,Chennai,Pen Pack,Stationery,7,50.0,350.0,61.3,2026-02-01
+4001,Amit Verma,Pune,Mouse,Electronics,2,750.0,1500.0,275.91,2026-02-10

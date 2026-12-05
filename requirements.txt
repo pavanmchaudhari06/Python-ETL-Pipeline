@@ -1,0 +1,7 @@
+pandas
+psycopg[binary]
+python-dotenv
+openpyxl
+streamlit
+plotly
+pytest

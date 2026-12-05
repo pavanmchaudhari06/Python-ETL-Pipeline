@@ -1,0 +1,21 @@
+OrderID,Customer,City,Product,Category,Quantity,Price,Sales,Profit,OrderDate
+3001,Divya Rao,Kochi,Keyboard,Electronics,8,1800.0,14400.0,1641.88,2026-02-07
+3002,Meera Joshi,Kochi,Mouse,Electronics,2,750.0,1500.0,258.39,2026-02-14
+3003,Priya Reddy,Hyderabad,Notebook,Stationery,1,120.0,120.0,20.91,2026-02-13
+3004,Sneha Patil,Jaipur,Desk,Furniture,2,8500.0,17000.0,1951.8,2026-02-05
+3005,Sneha Patil,Bangalore,Office Chair,Furniture,3,6500.0,19500.0,2320.43,2026-02-15
+3006,Rohit Kumar,Hyderabad,Pen Pack,Stationery,2,50.0,100.0,8.71,2026-02-03
+3007,Divya Rao,Mumbai,Monitor,Electronics,3,12500.0,37500.0,5133.67,2026-02-28
+3008,Rahul Sharma,Kochi,Office Chair,Furniture,1,6500.0,6500.0,669.82,2026-02-09
+3009,Rohit Kumar,Jaipur,Notebook,Stationery,5,120.0,600.0,83.53,2026-02-05
+3010,Rahul Sharma,Hyderabad,Monitor,Electronics,5,12500.0,62500.0,6904.88,2026-02-24
+3011,Divya Rao,Delhi,Desk,Furniture,1,8500.0,8500.0,739.67,2026-02-02
+3012,Priya Reddy,Bangalore,Pen Pack,Stationery,2,50.0,100.0,19.92,2026-02-22
+3013,Anjali Mehta,Mumbai,Monitor,Electronics,7,12500.0,87500.0,8468.61,2026-02-19
+3014,Karan Singh,Chennai,Bookshelf,Furniture,1,9200.0,9200.0,1533.76,2026-02-09
+3015,Karan Singh,Delhi,Monitor,Electronics,6,12500.0,75000.0,8506.2,2026-02-22
+3016,Priya Reddy,Hyderabad,Printer,Electronics,8,14500.0,116000.0,14414.72,2026-02-15
+3017,Sneha Patil,Pune,Bookshelf,Furniture,2,9200.0,18400.0,1660.72,2026-02-05
+3018,Meera Joshi,Pune,Desk,Furniture,2,8500.0,17000.0,3452.66,2026-02-06
+3019,Rohit Kumar,Hyderabad,Notebook,Stationery,5,120.0,600.0,99.38,2026-02-22
+3020,Priya Reddy,Delhi,Pen Pack,Stationery,5,50.0,250.0,52.61,2026-02-09
